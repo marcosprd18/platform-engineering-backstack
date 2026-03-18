@@ -1,0 +1,11 @@
+apiVersion: platform.hooli.tech/v1alpha1
+kind: XQueueClaim
+metadata:
+  name: test-queue
+spec:
+  location: US
+  providerName: default
+  visibilityTimeoutSeconds: 30
+  maxMessageSize: 262144
+  tags:
+    tag: 1
